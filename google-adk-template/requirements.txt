@@ -1,9 +1,0 @@
-python-dotenv
-google-genai
-google-adk
-xpander-sdk
-openai
-anthropic
-litellm
-azure-ai-inference
-aiohttp
